@@ -102,7 +102,9 @@ sudo systemctl enable --now wazuh-agent
 I verified that the service was running and confirmed that the endpoint appeared as **Active** in the Wazuh dashboard.
 
 
-![Agent Service Status](screenshots/agent-service-status.png)  ![Agent Active in Dashboard](screenshots/agent-active-in-dashboard.png)
+![Agent Service Status](screenshots/agent-service-status.png)  
+
+![Agent Active in Dashboard](screenshots/agent-active-in-dashboard.png)
 
 ---
 
@@ -119,7 +121,9 @@ ping 192.168.56.104
 The test was successful, confirming communication between the two virtual machines over the Host-only network.
 
 
-![Ubuntu to Wazuh Ping](screenshots/ubuntu-to-wazuh-ping.png) ثم ![Wazuh to Ubuntu Ping](screenshots/wazuh-to-ubuntu-ping.png)
+![Ubuntu to Wazuh Ping](screenshots/ubuntu-to-wazuh-ping.png) 
+
+![Wazuh to Ubuntu Ping](screenshots/wazuh-to-ubuntu-ping.png)
 
 ---
 
@@ -143,6 +147,7 @@ The scan identified:
 The scan confirmed that the SSH service was accessible on the Ubuntu endpoint.
 
 ![Nmap SSH Scan](screenshots/nmap-ssh-scan.png) 
+
 ![SSH Service Status](screenshots/ssh-service-status.png)
 
 ---
@@ -262,13 +267,16 @@ Wazuh successfully detected the SSH authentication failure.
 ```text
 Nov 28 07:00:56 lab sshd-session[18538]:
 Failed password for soc-test from 192.168.56.106 port 43668 ssh2
+
 ```
 
 The alert confirmed that Wazuh successfully collected and analyzed the SSH authentication event.
 
 
 ![SSH Failed Login Alert](screenshots/ssh-failed-login-alert.png) 
+
 ![Wazuh Security Events](screenshots/wazuh-security-events.png)
+
 ---
 
 ### 13. MITRE ATT&CK Mapping
