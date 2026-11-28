@@ -360,7 +360,7 @@ soc-home-lab/
 │   ├── ssh-log-investigation.png
 │   ├── ssh-failed-login-alert.png
 │   └── wazuh-security-events.png
-└── reports/
+└── report/
     ├── ssh-authentication-investigation.md
     └── wazuh-threat-hunting-report.pdf
 ```
