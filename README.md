@@ -53,6 +53,8 @@ The installed Wazuh version was:
 
 I accessed the Wazuh dashboard and confirmed that the SIEM environment was operational.
 
+
+![Wazuh Dashboard](screenshots/wazuh-dashboard.png)
 ---
 
 ### 4. Ubuntu Endpoint Preparation
@@ -69,6 +71,8 @@ The Ubuntu endpoint was configured with:
 
 I also installed the OpenSSH server to enable SSH connectivity for the lab exercise.
 
+
+![OpenSSH Installation](screenshots/openssh-installation.png)
 ---
 
 ### 5. Wazuh Agent Installation and Enrollment
@@ -97,6 +101,9 @@ sudo systemctl enable --now wazuh-agent
 
 I verified that the service was running and confirmed that the endpoint appeared as **Active** in the Wazuh dashboard.
 
+
+![Agent Service Status](screenshots/agent-service-status.png)  ![Agent Active in Dashboard](screenshots/agent-active-in-dashboard.png)
+
 ---
 
 ### 6. Network Connectivity Testing
@@ -110,6 +117,9 @@ ping 192.168.56.104
 ```
 
 The test was successful, confirming communication between the two virtual machines over the Host-only network.
+
+
+![Ubuntu to Wazuh Ping](screenshots/ubuntu-to-wazuh-ping.png) ثم ![Wazuh to Ubuntu Ping](screenshots/wazuh-to-ubuntu-ping.png)
 
 ---
 
@@ -131,6 +141,9 @@ The scan identified:
 - Version: `OpenSSH 10.2p1 Ubuntu 2ubuntu3.8`
 
 The scan confirmed that the SSH service was accessible on the Ubuntu endpoint.
+
+![Nmap SSH Scan](screenshots/nmap-ssh-scan.png) 
+![SSH Service Status](screenshots/ssh-service-status.png)
 
 ---
 
@@ -158,6 +171,10 @@ passwordauthentication yes
 
 This assessment identified password-based authentication as an area worth reviewing and monitoring.
 
+
+![SSH Configuration](screenshots/ssh-configuration.png)
+
+
 ---
 
 ### 9. Test Account Preparation
@@ -171,6 +188,9 @@ sudo adduser soc-test
 This account was used for the controlled SSH authentication test.
 
 A dedicated lab account helped keep the exercise separate from normal user accounts.
+
+
+![Test Account Creation](screenshots/test-account-creation.png)
 
 ---
 
@@ -210,6 +230,9 @@ Failed password for soc-test from 192.168.56.106 port 43668 ssh2
 
 This confirmed that the failed SSH authentication event was logged by the endpoint.
 
+
+![SSH Log Investigation](screenshots/ssh-log-investigation.png)
+
 ---
 
 ### 12. Wazuh Alert Detection and Analysis
@@ -243,6 +266,9 @@ Failed password for soc-test from 192.168.56.106 port 43668 ssh2
 
 The alert confirmed that Wazuh successfully collected and analyzed the SSH authentication event.
 
+
+![SSH Failed Login Alert](screenshots/ssh-failed-login-alert.png) 
+![Wazuh Security Events](screenshots/wazuh-security-events.png)
 ---
 
 ### 13. MITRE ATT&CK Mapping
@@ -317,30 +343,26 @@ Successfully built a basic SOC home lab and validated Wazuh's ability to detect 
 
 ### 17. Project Evidence
 
-Suggested screenshot organization:
-
 ```text
 soc-home-lab/
-│
 ├── README.md
-│
 ├── screenshots/
-│   ├── 01-wazuh-dashboard.png
-│   ├── 02-wazuh-services.png
-│   ├── 03-victim-to-wazuh-ping.png
-│   ├── 04-wazuh-to-victim-ping.png
-│   ├── 05-agent-installation.png
-│   ├── 06-agent-registration.png
-│   ├── 07-agent-running.png
-│   ├── 08-agent-active-dashboard.png
-│   ├── 09-kali-to-ubuntu-connectivity.png
-│   ├── 10-nmap-ssh-discovery.png
-│   ├── 11-ssh-service-running.png
-│   ├── 12-ssh-security-configuration.png
-│   └── 13-wazuh-ssh-authentication-failure.png
-│
+│   ├── wazuh-dashboard.png
+│   ├── openssh-installation.png
+│   ├── agent-service-status.png
+│   ├── agent-active-in-dashboard.png
+│   ├── ubuntu-to-wazuh-ping.png
+│   ├── wazuh-to-ubuntu-ping.png
+│   ├── nmap-ssh-scan.png
+│   ├── ssh-service-status.png
+│   ├── ssh-configuration.png
+│   ├── test-account-creation.png
+│   ├── ssh-log-investigation.png
+│   ├── ssh-failed-login-alert.png
+│   └── wazuh-security-events.png
 └── reports/
-    └── ssh-authentication-investigation.md
+    ├── ssh-authentication-investigation.md
+    └── wazuh-threat-hunting-report.pdf
 ```
 
 Only include screenshots that were actually captured.
