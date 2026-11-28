@@ -34,7 +34,7 @@ The lab was built using Oracle VirtualBox with an isolated Host-only network and
 - NAT adapter for internet connectivity.
 - Host-only adapter for communication between lab machines.
 - No Bridged networking was used.
-
+Note: The Ubuntu machine initially had the IP address 192.168.56.103. After the network configuration changed, it received a new IP address: 192.168.56.104. I updated the lab configuration and continued using the new IP address.
 ---
 
 ### 3. Wazuh SIEM Deployment
