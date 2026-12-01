@@ -393,3 +393,7 @@ Only include screenshots that were actually captured.
 **Project Classification:** SOC Level 1 Home Lab  
 **Project Focus:** SIEM Monitoring, SSH Authentication Detection, Alert Investigation, and Security Reporting  
 **Environment:** Isolated Virtual Lab
+
+
+## Disclaimer
+This project was conducted in an isolated virtual lab environment. All IP addresses shown are lab IPs used for educational purposes only. The project was made public because it contains no real or sensitive IP addresses.
