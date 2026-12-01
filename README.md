@@ -1,4 +1,9 @@
 # SOC Home Lab – End-to-End Project
+
+**Disclaimer:** This project uses private lab IP addresses in an isolated virtual environment. No real or sensitive IP addresses are exposed.
+
+
+
 ## Building a Basic SOC Environment Using Wazuh, Ubuntu, and Kali Linux
 
 ### 1. Project Overview
@@ -394,6 +399,3 @@ Only include screenshots that were actually captured.
 **Project Focus:** SIEM Monitoring, SSH Authentication Detection, Alert Investigation, and Security Reporting  
 **Environment:** Isolated Virtual Lab
 
-
-## Disclaimer
-This project was conducted in an isolated virtual lab environment. All IP addresses shown are lab IPs used for educational purposes only. The project was made public because it contains no real or sensitive IP addresses.
